@@ -1,0 +1,91 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date         : Tue Dec 22 10:48:45 2026
+| Host         : DESKTOP-I6IMDGD running 64-bit major release  (build 9200)
+| Command      : report_cdc -details -severity Critical -file C:/GITHUB_LINKEDLN/reports/V2_4_CDC_Critical.rpt
+| Design       : design_1_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.11 2014-09-11
+---------------------------------------------------------------------------------------------------------------
+
+CDC Report
+
+ID      Severity  Count  Description
+------  --------  -----  ------------------------------------
+CDC-1   Critical     21  1-bit unknown CDC circuitry
+CDC-13  Critical     10  1-bit CDC path on a non-FD primitive
+
+Source Clock: clk_fpga_0
+Destination Clock: clk_40mhz
+CDC Type: User Ignored
+
+Row  ID      Severity  Description                           Depth  Exception   Source (From)                                                                         Destination (To)
+---  ------  --------  ------------------------------------  -----  ----------  ------------------------------------------------------------------------------------  --------------------------------------------------------------------------
+  1  CDC-13  Critical  1-bit CDC path on a non-FD primitive      0  False Path  design_1_i/FRA_Integrated_0/inst/u_acq/adc_spi_sel_reg[2]/C                           design_1_i/FRA_Integrated_0/inst/u_acq/adc_mux_2/S1
+  2  CDC-13  Critical  1-bit CDC path on a non-FD primitive      0  False Path  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_freq_config/active_freq_sel_reg[2]/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/S1
+
+Source Clock: clk_fpga_0
+Destination Clock: clk_48mhz
+CDC Type: User Ignored
+
+Row  ID      Severity  Description                           Depth  Exception   Source (From)                                                                         Destination (To)
+---  ------  --------  ------------------------------------  -----  ----------  ------------------------------------------------------------------------------------  --------------------------------------------------------------------------
+  1  CDC-13  Critical  1-bit CDC path on a non-FD primitive      0  False Path  design_1_i/FRA_Integrated_0/inst/u_acq/adc_spi_sel_reg[2]/C                           design_1_i/FRA_Integrated_0/inst/u_acq/adc_mux_1/S1
+  2  CDC-13  Critical  1-bit CDC path on a non-FD primitive      0  False Path  design_1_i/FRA_Integrated_0/inst/u_acq/adc_spi_sel_reg[2]/C                           design_1_i/FRA_Integrated_0/inst/u_acq/adc_mux_2/S0
+  3  CDC-13  Critical  1-bit CDC path on a non-FD primitive      0  False Path  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_freq_config/active_freq_sel_reg[1]/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_1/S1
+  4  CDC-13  Critical  1-bit CDC path on a non-FD primitive      0  False Path  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_freq_config/active_freq_sel_reg[2]/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/S0
+
+Source Clock: clk_fpga_0
+Destination Clock: clk_64mhz
+CDC Type: User Ignored
+
+Row  ID      Severity  Description                           Depth  Exception   Source (From)                                                                         Destination (To)
+---  ------  --------  ------------------------------------  -----  ----------  ------------------------------------------------------------------------------------  --------------------------------------------------------------------------
+  1  CDC-13  Critical  1-bit CDC path on a non-FD primitive      0  False Path  design_1_i/FRA_Integrated_0/inst/u_acq/adc_spi_sel_reg[2]/C                           design_1_i/FRA_Integrated_0/inst/u_acq/adc_mux_1/S0
+  2  CDC-13  Critical  1-bit CDC path on a non-FD primitive      0  False Path  design_1_i/FRA_Integrated_0/inst/u_acq/adc_spi_sel_reg[2]/C                           design_1_i/FRA_Integrated_0/inst/u_acq/adc_mux_2/S0
+  3  CDC-13  Critical  1-bit CDC path on a non-FD primitive      0  False Path  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_freq_config/active_freq_sel_reg[1]/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_1/S0
+  4  CDC-13  Critical  1-bit CDC path on a non-FD primitive      0  False Path  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_freq_config/active_freq_sel_reg[2]/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/S0
+
+Source Clock: dac_clk40
+Destination Clock: clk_fpga_0
+CDC Type: Safely Timed
+
+Row  ID     Severity  Description                  Depth  Exception                Source (From)                                                                      Destination (To)
+---  -----  --------  ---------------------------  -----  -----------------------  ---------------------------------------------------------------------------------  -------------------------------------------------------------------------------------------
+  1  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[0]/CE
+  2  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[1]/CE
+  3  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[2]/CE
+  4  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[3]/CE
+  5  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_config_error_reg/D
+  6  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/gen_write_error_reg/D
+  7  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/error_hold_reg/C    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/gen_read_error_reg/D
+
+Source Clock: dac_clk48
+Destination Clock: clk_fpga_0
+CDC Type: Safely Timed
+
+Row  ID     Severity  Description                  Depth  Exception                Source (From)                                                                      Destination (To)
+---  -----  --------  ---------------------------  -----  -----------------------  ---------------------------------------------------------------------------------  -------------------------------------------------------------------------------------------
+  1  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[0]/CE
+  2  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[1]/CE
+  3  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[2]/CE
+  4  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[3]/CE
+  5  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_config_error_reg/D
+  6  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/gen_write_error_reg/D
+  7  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/error_hold_reg/C    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/gen_read_error_reg/D
+
+Source Clock: dac_clk64
+Destination Clock: clk_fpga_0
+CDC Type: Safely Timed
+
+Row  ID     Severity  Description                  Depth  Exception                Source (From)                                                                      Destination (To)
+---  -----  --------  ---------------------------  -----  -----------------------  ---------------------------------------------------------------------------------  -------------------------------------------------------------------------------------------
+  1  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[0]/CE
+  2  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[1]/CE
+  3  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[2]/CE
+  4  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[3]/CE
+  5  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_config_error_reg/D
+  6  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/error_hold_reg/C  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/gen_write_error_reg/D
+  7  CDC-1  Critical  1-bit unknown CDC circuitry      0  Max Delay Datapath Only  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/error_hold_reg/C    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/gen_read_error_reg/D
+

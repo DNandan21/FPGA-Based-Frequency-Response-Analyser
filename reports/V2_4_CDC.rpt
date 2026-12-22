@@ -1,0 +1,31 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date         : Tue Dec 22 10:39:57 2026
+| Host         : DESKTOP-I6IMDGD running 64-bit major release  (build 9200)
+| Command      : report_cdc -file C:/GITHUB_LINKEDLN/reports/V2_4_CDC.rpt
+| Design       : design_1_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.11 2014-09-11
+------------------------------------------------------------------------------------
+
+CDC Report
+
+Severity  Source Clock  Destination Clock  CDC Type      Exceptions               Endpoints  Safe  Unsafe  Unknown  No ASYNC_REG  
+--------  ------------  -----------------  ------------  -----------------------  ---------  ----  ------  -------  ------------  
+Critical  clk_fpga_0    clk_40mhz          User Ignored  False Path                       2     0       2        0             0  
+Critical  clk_fpga_0    clk_48mhz          User Ignored  False Path                       4     0       4        0             0  
+Critical  clk_fpga_0    clk_64mhz          User Ignored  False Path                       4     0       4        0             0  
+Critical  dac_clk40     clk_fpga_0         Safely Timed  Max Delay Datapath Only         34    27       0        7             0  
+Critical  dac_clk48     clk_fpga_0         Safely Timed  Max Delay Datapath Only         34    27       0        7             0  
+Critical  dac_clk64     clk_fpga_0         Safely Timed  Max Delay Datapath Only         34    27       0        7             0  
+Warning   clk_fpga_0    adc_clk40          Safely Timed  Max Delay Datapath Only         46    46       0        0             0  
+Warning   clk_fpga_0    adc_clk48          Safely Timed  Max Delay Datapath Only         46    46       0        0             0  
+Warning   clk_fpga_0    adc_clk64          Safely Timed  Max Delay Datapath Only         46    46       0        0             0  
+Warning   adc_clk40     clk_fpga_0         Safely Timed  Max Delay Datapath Only         65    65       0        0             0  
+Warning   adc_clk48     clk_fpga_0         Safely Timed  Max Delay Datapath Only         65    65       0        0             0  
+Warning   adc_clk64     clk_fpga_0         Safely Timed  Max Delay Datapath Only         65    65       0        0             0  
+Warning   clk_fpga_0    dac_clk40          Safely Timed  Max Delay Datapath Only         45    45       0        0             0  
+Warning   clk_fpga_0    dac_clk48          Safely Timed  Max Delay Datapath Only         45    45       0        0             0  
+Warning   clk_fpga_0    dac_clk64          Safely Timed  Max Delay Datapath Only         45    45       0        0             0  
+

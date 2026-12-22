@@ -1,0 +1,36 @@
+open_wave_config C:/FRA_DEVELOPMENT/FRA_Integrated_V2_0/tb_fra_integrated_top_behav.wcfg
+source tb_fra_integrated_top.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Info: [XPM_MEMORY 20-1] MEMORY_PRIMITIVE (0) instructs Vivado Synthesis to choose the memory primitive type. Depending on their values, other XPM_MEMORY parameters may preclude the choice of certain memory primitive types. Review XPM_MEMORY documentation and parameter values to understand any limitations, or set MEMORY_PRIMITIVE to a different value. tb_fra_integrated_top.dut.u_gen.u_core.u_dac.u_fifo.fifo_inst.inst.gen_fifo.xpm_fifo_axis_inst.xpm_fifo_base_inst.gen_sdpram.xpm_memory_base_inst.config_drc
+Time: 1 ps  Iteration: 0  Process: /tb_fra_integrated_top/dut/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/Initial285_201  File: /wrk/2018.3/nightly/2018_12_06_2405991/packages/customer/vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_fra_integrated_top_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:10 ; elapsed = 00:05:21 . Memory (MB): peak = 1003.148 ; gain = 0.000
+run all
+
+STAGE 1: DAC INITIALIZATION
+PASS 1 DAC initialization and ADC boot/idle at PS-selected speed 4 @ 113630000
+PASS independent ADC speed register selections
+PASS ADC configuration and sample pairs; period ticks=5341
+CYCLE START 900000 mHz
+COMMIT freq=900000 mHz gain=-6007 mdB phase=-29959 mdeg frame_to_commit=4.57 us cycle_start_to_commit=1115.73 us
+CYCLE START 1000000 mHz
+COMMIT freq=1000000 mHz gain=-5965 mdB phase=-30789 mdeg frame_to_commit=4.57 us cycle_start_to_commit=1004.62 us
+PASS final DAC zero before sweep_complete: frame=408000 code=8000 voltage=0 mV
+RESULT 0: logN=3 gain=-6007 mdB phase=-29959 mdeg flags=c6cc0000
+RESULT 1: logN=3 gain=-5965 mdB phase=-30789 mdeg flags=d6cc0000
+Last frame-to-commit latency: 4.57 us
+Maximum frame-to-commit latency: 4.57 us
+PASS nominal 36k integrated 900/1000 Hz sweep and FFT results
+PASS DAC zero held for at least 100 us after sweep
+$finish called at time : 2607260 ns : File "C:/FRA_DEVELOPMENT/FRA_Integrated_V2_0/FRA_Integrated_V2_0.srcs/sources_1/imports/Integarted_codes/tb_fra_integrated_top.v" Line 1438
+run: Time (s): cpu = 00:00:46 ; elapsed = 00:07:46 . Memory (MB): peak = 1003.148 ; gain = 0.000

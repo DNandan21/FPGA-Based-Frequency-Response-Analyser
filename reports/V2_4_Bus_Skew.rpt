@@ -1,0 +1,1440 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date         : Tue Dec 22 10:40:05 2026
+| Host         : DESKTOP-I6IMDGD running 64-bit major release  (build 9200)
+| Command      : report_bus_skew -file C:/GITHUB_LINKEDLN/reports/V2_4_Bus_Skew.rpt
+| Design       : design_1_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.11 2014-09-11
+------------------------------------------------------------------------------------
+
+Bus Skew Report
+
+Table of Contents
+-----------------
+1. Bus Skew Report Summary
+2. Bus Skew Report Per Constraint
+
+1. Bus Skew Report Summary
+--------------------------
+
+Id  Position  From                            To                              Corner  Requirement(ns)  Actual(ns)  Slack(ns)
+--  --------  ------------------------------  ------------------------------  ------  ---------------  ----------  ---------
+1   19        [get_cells -quiet -hier -regexp {.*u_read_cdc/cmd_hold_reg\[[0-9]+\]$}]
+                                              [get_cells -quiet -hier -regexp {.*u_read_cdc/spi_read_cmd_reg\[[0-9]+\]$}]
+                                                                              Slow             10.000       1.346      8.654
+2   21        [get_cells -quiet -hier -regexp {.*u_read_cdc/data_hold_reg\[[0-9]+\]$}]
+                                              [get_cells -quiet -hier -regexp {.*u_read_cdc/gen_read_data_reg\[[0-9]+\]$}]
+                                                                              Slow             10.000       1.345      8.655
+3   24        [get_cells -quiet -hier -regexp {.*u_manual_cdc/addr_hold_reg\[[0-9]+\]$}]
+                                              [get_cells -quiet -hier -regexp {.*u_manual_cdc/spi_write_addr_reg\[[0-9]+\]$}]
+                                                                              Slow             10.000       1.188      8.812
+4   26        [get_cells -quiet -hier -regexp {.*u_manual_cdc/data_hold_reg\[[0-9]+\]$}]
+                                              [get_cells -quiet -hier -regexp {.*u_manual_cdc/spi_write_data_reg\[[0-9]+\]$}]
+                                                                              Slow             10.000       1.540      8.460
+5   29        [get_cells -quiet -hier -regexp {.*u_config_cdc/range_hold_reg\[[0-9]+\]$}]
+                                              [get_cells -quiet -hier -regexp {.*u_config_cdc/spi_range_sel_reg\[[0-9]+\]$}]
+                                                                              Slow             10.000       1.159      8.841
+6   31        [get_cells -quiet -hier -regexp {.*u_config_cdc/active_range_hold_reg\[[0-9]+\]$}]
+                                              [get_cells -quiet -hier -regexp {.*u_config_cdc/gen_active_range_reg\[[0-9]+\]$}]
+                                                                              Slow             10.000       1.151      8.849
+7   37        [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/tx_hold_reg\[[0-9]+\]$}]
+                                              [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/sh_reg\[[0-9]+\]$}]
+                                                                              Slow             10.000       2.034      7.966
+8   39        [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/bits_hold_reg\[[0-9]+\]$}]
+                                              [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/left_reg\[[0-9]+\]$}]
+                                                                              Slow             10.000       1.201      8.799
+9   41        [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/rx_hold_reg\[[0-9]+\]$}]
+                                              [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/rx_reg\[[0-9]+\]$}]
+                                                                              Slow             10.000       2.337      7.663
+10  46        [get_cells -quiet -hier -regexp {.*u_freq_config/active_freq_sel_reg\[[0-9]+\]$}]
+                                              [get_cells -quiet -hier -regexp {.*u_dac/freq_sel_sync1_reg\[[0-9]+\]$}]
+                                                                              Slow             10.000       1.317      8.683
+11  48        [get_cells -quiet -hier -regexp {.*u_acq/adc_spi_sel_reg\[[0-9]+\]$}]
+                                              [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/sel1_reg\[[0-9]+\]$}]
+                                                                              Slow             10.000       1.033      8.967
+12  54        [get_cells [list {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[0]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[1]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[2]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[3]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[4]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[5]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[6]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[7]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[8]}]]
+                                              [get_cells [list {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][0]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][1]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][2]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][3]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][4]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][5]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][6]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][7]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][8]}]]
+                                                                              Slow             10.000       1.359      8.641
+13  56        [get_cells [list {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[0]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[1]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[2]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[3]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[4]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[5]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[6]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[7]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[8]}]]
+                                              [get_cells [list {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][0]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][3]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][4]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][5]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][6]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][7]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][8]}]]
+                                                                              Slow             10.000       1.495      8.505
+
+
+2. Bus Skew Report Per Constraint
+---------------------------------
+
+Id: 1
+set_bus_skew -from [get_cells -quiet -hier -regexp {.*u_read_cdc/cmd_hold_reg\[[0-9]+\]$}] -to [get_cells -quiet -hier -regexp {.*u_read_cdc/spi_read_cmd_reg\[[0-9]+\]$}] 10.000
+Requirement: 10.000ns
+Endpoints: 8
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_fpga_0            dac_clk40             design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/spi_read_cmd_reg[5]/D
+                                                                            design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/spi_read_cmd_reg[6]/D
+                                                                                                            Slow         1.346      8.654
+
+
+Slack (MET) :             8.654ns  (requirement - actual skew)
+  Endpoint Source:        design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/cmd_hold_reg[5]/C
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Endpoint Destination:   design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/spi_read_cmd_reg[5]/D
+                            (rising edge-triggered cell FDCE clocked by dac_clk40)
+  Reference Source:       design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/cmd_hold_reg[6]/C
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Reference Destination:  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/spi_read_cmd_reg[6]/D
+                            (rising edge-triggered cell FDCE clocked by dac_clk40)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:   -1.933ns
+  Reference Relative Delay:  -3.446ns
+  Relative CRPR:              0.696ns
+  Uncertainty:                0.529ns
+  Actual Bus Skew:            1.346ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR + Uncertainty)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.713     3.007    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/s_axi_aclk
+    SLICE_X58Y97         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/cmd_hold_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X58Y97         FDCE (Prop_fdce_C_Q)         0.518     3.525 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/cmd_hold_reg[5]/Q
+                         net (fo=1, routed)           0.782     4.307    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/cmd_hold[5]
+    SLICE_X58Y98         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/spi_read_cmd_reg[5]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.570     2.749    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.083     2.832 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.691     4.524    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.091     4.615 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.541     6.155    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/req_seen_reg_0
+    SLICE_X58Y98         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/spi_read_cmd_reg[5]/C
+                         clock pessimism              0.115     6.270    
+    SLICE_X58Y98         FDCE (Setup_fdce_C_D)       -0.030     6.240    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/spi_read_cmd_reg[5]
+  -------------------------------------------------------------------
+                         data arrival                           4.307    
+                         clock arrival                          6.240    
+  -------------------------------------------------------------------
+                         relative delay                        -1.933    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.538     2.717    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/s_axi_aclk
+    SLICE_X57Y98         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/cmd_hold_reg[6]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X57Y98         FDCE (Prop_fdce_C_Q)         0.367     3.084 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/cmd_hold_reg[6]/Q
+                         net (fo=1, routed)           0.408     3.491    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/cmd_hold[6]
+    SLICE_X58Y98         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/spi_read_cmd_reg[6]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.762     3.056    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.088     3.144 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.855     4.999    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.101     5.100 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.716     6.816    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/req_seen_reg_0
+    SLICE_X58Y98         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/spi_read_cmd_reg[6]/C
+                         clock pessimism             -0.115     6.701    
+    SLICE_X58Y98         FDCE (Hold_fdce_C_D)         0.236     6.937    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/spi_read_cmd_reg[6]
+  -------------------------------------------------------------------
+                         data arrival                           3.491    
+                         clock arrival                          6.937    
+  -------------------------------------------------------------------
+                         relative delay                        -3.446    
+
+
+
+Id: 2
+set_bus_skew -from [get_cells -quiet -hier -regexp {.*u_read_cdc/data_hold_reg\[[0-9]+\]$}] -to [get_cells -quiet -hier -regexp {.*u_read_cdc/gen_read_data_reg\[[0-9]+\]$}] 10.000
+Requirement: 10.000ns
+Endpoints: 16
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+dac_clk40             clk_fpga_0            design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/gen_read_data_reg[3]/D
+                                                                            design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/gen_read_data_reg[8]/D
+                                                                                                            Slow         1.345      8.655
+
+
+Slack (MET) :             8.655ns  (requirement - actual skew)
+  Endpoint Source:        design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/data_hold_reg[3]/C
+                            (rising edge-triggered cell FDCE clocked by dac_clk40)
+  Endpoint Destination:   design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/gen_read_data_reg[3]/D
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Reference Source:       design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/data_hold_reg[8]/C
+                            (rising edge-triggered cell FDCE clocked by dac_clk40)
+  Reference Destination:  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/gen_read_data_reg[8]/D
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:    5.328ns
+  Reference Relative Delay:   3.841ns
+  Relative CRPR:              0.671ns
+  Uncertainty:                0.529ns
+  Actual Bus Skew:            1.345ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR + Uncertainty)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.762     3.056    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.088     3.144 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.855     4.999    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.101     5.100 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.715     6.815    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/req_seen_reg_0
+    SLICE_X58Y96         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/data_hold_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X58Y96         FDCE (Prop_fdce_C_Q)         0.478     7.293 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/data_hold_reg[3]/Q
+                         net (fo=1, routed)           0.637     7.930    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/data_hold_reg_n_0_[3]
+    SLICE_X57Y97         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/gen_read_data_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.538     2.717    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/s_axi_aclk
+    SLICE_X57Y97         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/gen_read_data_reg[3]/C
+                         clock pessimism              0.115     2.832    
+    SLICE_X57Y97         FDCE (Setup_fdce_C_D)       -0.229     2.603    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/gen_read_data_reg[3]
+  -------------------------------------------------------------------
+                         data arrival                           7.930    
+                         clock arrival                          2.603    
+  -------------------------------------------------------------------
+                         relative delay                         5.328    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.570     2.749    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.083     2.832 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.691     4.524    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.091     4.615 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.540     6.154    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/req_seen_reg_0
+    SLICE_X57Y94         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/data_hold_reg[8]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X57Y94         FDCE (Prop_fdce_C_Q)         0.367     6.521 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/data_hold_reg[8]/Q
+                         net (fo=1, routed)           0.405     6.926    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/data_hold_reg_n_0_[8]
+    SLICE_X56Y95         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/gen_read_data_reg[8]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.712     3.006    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/s_axi_aclk
+    SLICE_X56Y95         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/gen_read_data_reg[8]/C
+                         clock pessimism             -0.115     2.891    
+    SLICE_X56Y95         FDCE (Hold_fdce_C_D)         0.194     3.085    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_read_cdc/gen_read_data_reg[8]
+  -------------------------------------------------------------------
+                         data arrival                           6.926    
+                         clock arrival                          3.085    
+  -------------------------------------------------------------------
+                         relative delay                         3.841    
+
+
+
+Id: 3
+set_bus_skew -from [get_cells -quiet -hier -regexp {.*u_manual_cdc/addr_hold_reg\[[0-9]+\]$}] -to [get_cells -quiet -hier -regexp {.*u_manual_cdc/spi_write_addr_reg\[[0-9]+\]$}] 10.000
+Requirement: 10.000ns
+Endpoints: 8
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_fpga_0            dac_clk40             design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_addr_reg[0]/D
+                                                                            design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_addr_reg[7]/D
+                                                                                                            Slow         1.188      8.812
+
+
+Slack (MET) :             8.812ns  (requirement - actual skew)
+  Endpoint Source:        design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/addr_hold_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Endpoint Destination:   design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_addr_reg[0]/D
+                            (rising edge-triggered cell FDCE clocked by dac_clk40)
+  Reference Source:       design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/addr_hold_reg[7]/C
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Reference Destination:  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_addr_reg[7]/D
+                            (rising edge-triggered cell FDCE clocked by dac_clk40)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:   -1.946ns
+  Reference Relative Delay:  -3.311ns
+  Relative CRPR:              0.706ns
+  Uncertainty:                0.529ns
+  Actual Bus Skew:            1.188ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR + Uncertainty)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.905     3.199    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/s_axi_aclk
+    SLICE_X56Y102        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/addr_hold_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X56Y102        FDCE (Prop_fdce_C_Q)         0.456     3.655 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/addr_hold_reg[0]/Q
+                         net (fo=1, routed)           0.813     4.468    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/addr_hold[0]
+    SLICE_X58Y101        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_addr_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.570     2.749    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.083     2.832 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.691     4.524    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.091     4.615 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.715     6.330    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/req_seen_reg_0
+    SLICE_X58Y101        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_addr_reg[0]/C
+                         clock pessimism              0.115     6.445    
+    SLICE_X58Y101        FDCE (Setup_fdce_C_D)       -0.031     6.414    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_addr_reg[0]
+  -------------------------------------------------------------------
+                         data arrival                           4.468    
+                         clock arrival                          6.414    
+  -------------------------------------------------------------------
+                         relative delay                        -1.946    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.711     2.890    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/s_axi_aclk
+    SLICE_X56Y104        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/addr_hold_reg[7]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X56Y104        FDCE (Prop_fdce_C_Q)         0.367     3.257 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/addr_hold_reg[7]/Q
+                         net (fo=1, routed)           0.523     3.780    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/addr_hold[7]
+    SLICE_X59Y103        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_addr_reg[7]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.762     3.056    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.088     3.144 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.855     4.999    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.101     5.100 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.907     7.007    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/req_seen_reg_0
+    SLICE_X59Y103        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_addr_reg[7]/C
+                         clock pessimism             -0.115     6.892    
+    SLICE_X59Y103        FDCE (Hold_fdce_C_D)         0.199     7.091    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_addr_reg[7]
+  -------------------------------------------------------------------
+                         data arrival                           3.780    
+                         clock arrival                          7.091    
+  -------------------------------------------------------------------
+                         relative delay                        -3.311    
+
+
+
+Id: 4
+set_bus_skew -from [get_cells -quiet -hier -regexp {.*u_manual_cdc/data_hold_reg\[[0-9]+\]$}] -to [get_cells -quiet -hier -regexp {.*u_manual_cdc/spi_write_data_reg\[[0-9]+\]$}] 10.000
+Requirement: 10.000ns
+Endpoints: 16
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_fpga_0            dac_clk40             design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_data_reg[5]/D
+                                                                            design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_data_reg[10]/D
+                                                                                                            Slow         1.540      8.460
+
+
+Slack (MET) :             8.460ns  (requirement - actual skew)
+  Endpoint Source:        design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/data_hold_reg[5]/C
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Endpoint Destination:   design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_data_reg[5]/D
+                            (rising edge-triggered cell FDCE clocked by dac_clk40)
+  Reference Source:       design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/data_hold_reg[10]/C
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Reference Destination:  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_data_reg[10]/D
+                            (rising edge-triggered cell FDCE clocked by dac_clk40)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:   -1.777ns
+  Reference Relative Delay:  -3.422ns
+  Relative CRPR:              0.634ns
+  Uncertainty:                0.529ns
+  Actual Bus Skew:            1.540ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR + Uncertainty)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.894     3.188    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/s_axi_aclk
+    SLICE_X65Y120        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/data_hold_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X65Y120        FDCE (Prop_fdce_C_Q)         0.419     3.607 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/data_hold_reg[5]/Q
+                         net (fo=1, routed)           0.836     4.443    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/data_hold[5]
+    SLICE_X65Y115        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_data_reg[5]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.570     2.749    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.083     2.832 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.691     4.524    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.091     4.615 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.712     6.327    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/req_seen_reg_0
+    SLICE_X65Y115        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_data_reg[5]/C
+                         clock pessimism              0.115     6.442    
+    SLICE_X65Y115        FDCE (Setup_fdce_C_D)       -0.222     6.220    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_data_reg[5]
+  -------------------------------------------------------------------
+                         data arrival                           4.443    
+                         clock arrival                          6.220    
+  -------------------------------------------------------------------
+                         relative delay                        -1.777    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.709     2.888    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/s_axi_aclk
+    SLICE_X62Y113        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/data_hold_reg[10]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X62Y113        FDCE (Prop_fdce_C_Q)         0.418     3.306 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/data_hold_reg[10]/Q
+                         net (fo=1, routed)           0.395     3.701    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/data_hold[10]
+    SLICE_X62Y111        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_data_reg[10]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.762     3.056    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.088     3.144 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.855     4.999    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.101     5.100 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.906     7.006    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/req_seen_reg_0
+    SLICE_X62Y111        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_data_reg[10]/C
+                         clock pessimism             -0.115     6.891    
+    SLICE_X62Y111        FDCE (Hold_fdce_C_D)         0.232     7.123    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_manual_cdc/spi_write_data_reg[10]
+  -------------------------------------------------------------------
+                         data arrival                           3.701    
+                         clock arrival                          7.123    
+  -------------------------------------------------------------------
+                         relative delay                        -3.422    
+
+
+
+Id: 5
+set_bus_skew -from [get_cells -quiet -hier -regexp {.*u_config_cdc/range_hold_reg\[[0-9]+\]$}] -to [get_cells -quiet -hier -regexp {.*u_config_cdc/spi_range_sel_reg\[[0-9]+\]$}] 10.000
+Requirement: 10.000ns
+Endpoints: 4
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_fpga_0            dac_clk40             design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/spi_range_sel_reg[0]/D
+                                                                            design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/spi_range_sel_reg[2]/D
+                                                                                                            Slow         1.159      8.841
+
+
+Slack (MET) :             8.841ns  (requirement - actual skew)
+  Endpoint Source:        design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/range_hold_reg[0]/C
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0)
+  Endpoint Destination:   design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/spi_range_sel_reg[0]/D
+                            (rising edge-triggered cell FDPE clocked by dac_clk40)
+  Reference Source:       design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/range_hold_reg[2]/C
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Reference Destination:  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/spi_range_sel_reg[2]/D
+                            (rising edge-triggered cell FDCE clocked by dac_clk40)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:   -1.923ns
+  Reference Relative Delay:  -3.308ns
+  Relative CRPR:              0.755ns
+  Uncertainty:                0.529ns
+  Actual Bus Skew:            1.159ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR + Uncertainty)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.905     3.199    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/s_axi_aclk
+    SLICE_X59Y102        FDPE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/range_hold_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X59Y102        FDPE (Prop_fdpe_C_Q)         0.419     3.618 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/range_hold_reg[0]/Q
+                         net (fo=1, routed)           0.664     4.282    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/range_hold[0]
+    SLICE_X61Y103        FDPE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/spi_range_sel_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.570     2.749    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.083     2.832 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.691     4.524    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.091     4.615 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.717     6.332    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/req_seen_reg_0
+    SLICE_X61Y103        FDPE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/spi_range_sel_reg[0]/C
+                         clock pessimism              0.115     6.447    
+    SLICE_X61Y103        FDPE (Setup_fdpe_C_D)       -0.242     6.205    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/spi_range_sel_reg[0]
+  -------------------------------------------------------------------
+                         data arrival                           4.282    
+                         clock arrival                          6.205    
+  -------------------------------------------------------------------
+                         relative delay                        -1.923    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.712     2.891    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/s_axi_aclk
+    SLICE_X59Y102        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/range_hold_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X59Y102        FDCE (Prop_fdce_C_Q)         0.367     3.258 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/range_hold_reg[2]/Q
+                         net (fo=1, routed)           0.524     3.782    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/range_hold[2]
+    SLICE_X61Y103        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/spi_range_sel_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.762     3.056    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.088     3.144 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.855     4.999    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.101     5.100 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.909     7.009    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/req_seen_reg_0
+    SLICE_X61Y103        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/spi_range_sel_reg[2]/C
+                         clock pessimism             -0.115     6.894    
+    SLICE_X61Y103        FDCE (Hold_fdce_C_D)         0.196     7.090    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/spi_range_sel_reg[2]
+  -------------------------------------------------------------------
+                         data arrival                           3.782    
+                         clock arrival                          7.090    
+  -------------------------------------------------------------------
+                         relative delay                        -3.308    
+
+
+
+Id: 6
+set_bus_skew -from [get_cells -quiet -hier -regexp {.*u_config_cdc/active_range_hold_reg\[[0-9]+\]$}] -to [get_cells -quiet -hier -regexp {.*u_config_cdc/gen_active_range_reg\[[0-9]+\]$}] 10.000
+Requirement: 10.000ns
+Endpoints: 4
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+dac_clk40             clk_fpga_0            design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[1]/D
+                                                                            design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[0]/D
+                                                                                                            Slow         1.151      8.849
+
+
+Slack (MET) :             8.849ns  (requirement - actual skew)
+  Endpoint Source:        design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/active_range_hold_reg[1]/C
+                            (rising edge-triggered cell FDPE clocked by dac_clk40)
+  Endpoint Destination:   design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[1]/D
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0)
+  Reference Source:       design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/active_range_hold_reg[0]/C
+                            (rising edge-triggered cell FDPE clocked by dac_clk40)
+  Reference Destination:  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[0]/D
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:    5.310ns
+  Reference Relative Delay:   3.959ns
+  Relative CRPR:              0.729ns
+  Uncertainty:                0.529ns
+  Actual Bus Skew:            1.151ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR + Uncertainty)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.762     3.056    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.088     3.144 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.855     4.999    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.101     5.100 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.909     7.009    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/req_seen_reg_0
+    SLICE_X63Y104        FDPE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/active_range_hold_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X63Y104        FDPE (Prop_fdpe_C_Q)         0.456     7.465 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/active_range_hold_reg[1]/Q
+                         net (fo=1, routed)           0.773     8.238    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/active_range_hold[1]
+    SLICE_X64Y103        FDPE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.715     2.894    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/s_axi_aclk
+    SLICE_X64Y103        FDPE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[1]/C
+                         clock pessimism              0.115     3.009    
+    SLICE_X64Y103        FDPE (Setup_fdpe_C_D)       -0.081     2.928    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[1]
+  -------------------------------------------------------------------
+                         data arrival                           8.238    
+                         clock arrival                          2.928    
+  -------------------------------------------------------------------
+                         relative delay                         5.310    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.570     2.749    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.083     2.832 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.691     4.524    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.091     4.615 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.717     6.332    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/req_seen_reg_0
+    SLICE_X60Y104        FDPE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/active_range_hold_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X60Y104        FDPE (Prop_fdpe_C_Q)         0.367     6.699 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/active_range_hold_reg[0]/Q
+                         net (fo=1, routed)           0.539     7.237    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/active_range_hold[0]
+    SLICE_X64Y103        FDPE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.907     3.201    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/s_axi_aclk
+    SLICE_X64Y103        FDPE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[0]/C
+                         clock pessimism             -0.115     3.086    
+    SLICE_X64Y103        FDPE (Hold_fdpe_C_D)         0.192     3.278    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_config_cdc/gen_active_range_reg[0]
+  -------------------------------------------------------------------
+                         data arrival                           7.237    
+                         clock arrival                          3.278    
+  -------------------------------------------------------------------
+                         relative delay                         3.959    
+
+
+
+Id: 7
+set_bus_skew -from [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/tx_hold_reg\[[0-9]+\]$}] -to [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/sh_reg\[[0-9]+\]$}] 10.000
+Requirement: 10.000ns
+Endpoints: 39
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_fpga_0            adc_clk40             design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sh_reg[54]/D
+                                                                            design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sh_reg[31]/D
+                                                                                                            Slow         2.034      7.966
+
+
+Slack (MET) :             7.966ns  (requirement - actual skew)
+  Endpoint Source:        design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/tx_hold_reg[54]/C
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Endpoint Destination:   design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sh_reg[54]/D
+                            (rising edge-triggered cell FDCE clocked by adc_clk40)
+  Reference Source:       design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/tx_hold_reg[31]/C
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Reference Destination:  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sh_reg[31]/D
+                            (rising edge-triggered cell FDCE clocked by adc_clk40)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:   -1.373ns
+  Reference Relative Delay:  -3.476ns
+  Relative CRPR:              0.599ns
+  Uncertainty:                0.529ns
+  Actual Bus Skew:            2.034ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR + Uncertainty)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.690     2.984    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/s_axi_aclk
+    SLICE_X30Y67         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/tx_hold_reg[54]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X30Y67         FDCE (Prop_fdce_C_Q)         0.518     3.502 r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/tx_hold_reg[54]/Q
+                         net (fo=1, routed)           0.521     4.023    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/tx_hold[54]
+    SLICE_X30Y67         LUT3 (Prop_lut3_I1_O)        0.148     4.171 r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sh[54]_i_1/O
+                         net (fo=1, routed)           0.475     4.646    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sh[54]
+    SLICE_X30Y65         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sh_reg[54]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock adc_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.570     2.749    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.083     2.832 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.691     4.524    design_1_i/FRA_Integrated_0/inst/u_acq/lopt_5
+    BUFGCTRL_X0Y1        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.091     4.615 r  design_1_i/FRA_Integrated_0/inst/u_acq/adc_mux_2/O
+                         net (fo=134, routed)         1.522     6.136    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/CLK
+    SLICE_X30Y65         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sh_reg[54]/C
+                         clock pessimism              0.115     6.251    
+    SLICE_X30Y65         FDCE (Setup_fdce_C_D)       -0.232     6.019    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sh_reg[54]
+  -------------------------------------------------------------------
+                         data arrival                           4.646    
+                         clock arrival                          6.019    
+  -------------------------------------------------------------------
+                         relative delay                        -1.373    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.476     2.655    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/s_axi_aclk
+    SLICE_X33Y61         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/tx_hold_reg[31]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X33Y61         FDCE (Prop_fdce_C_Q)         0.367     3.022 r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/tx_hold_reg[31]/Q
+                         net (fo=1, routed)           0.369     3.391    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/tx_hold[31]
+    SLICE_X32Y61         LUT3 (Prop_lut3_I1_O)        0.100     3.491 r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sh[31]_i_1/O
+                         net (fo=1, routed)           0.000     3.491    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sh[31]
+    SLICE_X32Y61         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sh_reg[31]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock adc_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.762     3.056    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.088     3.144 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.855     4.999    design_1_i/FRA_Integrated_0/inst/u_acq/lopt_5
+    BUFGCTRL_X0Y1        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.101     5.100 r  design_1_i/FRA_Integrated_0/inst/u_acq/adc_mux_2/O
+                         net (fo=134, routed)         1.652     6.752    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/CLK
+    SLICE_X32Y61         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sh_reg[31]/C
+                         clock pessimism             -0.115     6.637    
+    SLICE_X32Y61         FDCE (Hold_fdce_C_D)         0.330     6.967    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sh_reg[31]
+  -------------------------------------------------------------------
+                         data arrival                           3.491    
+                         clock arrival                          6.967    
+  -------------------------------------------------------------------
+                         relative delay                        -3.476    
+
+
+
+Id: 8
+set_bus_skew -from [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/bits_hold_reg\[[0-9]+\]$}] -to [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/left_reg\[[0-9]+\]$}] 10.000
+Requirement: 10.000ns
+Endpoints: 3
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_fpga_0            adc_clk40             design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/left_reg[3]/D
+                                                                            design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/left_reg[4]/D
+                                                                                                            Slow         1.201      8.799
+
+
+Slack (MET) :             8.799ns  (requirement - actual skew)
+  Endpoint Source:        design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/bits_hold_reg[3]/C
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Endpoint Destination:   design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/left_reg[3]/D
+                            (rising edge-triggered cell FDCE clocked by adc_clk40)
+  Reference Source:       design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/bits_hold_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Reference Destination:  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/left_reg[4]/D
+                            (rising edge-triggered cell FDCE clocked by adc_clk40)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:   -1.854ns
+  Reference Relative Delay:  -3.217ns
+  Relative CRPR:              0.691ns
+  Uncertainty:                0.529ns
+  Actual Bus Skew:            1.201ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR + Uncertainty)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.679     2.973    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/s_axi_aclk
+    SLICE_X28Y75         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/bits_hold_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X28Y75         FDCE (Prop_fdce_C_Q)         0.419     3.392 r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/bits_hold_reg[3]/Q
+                         net (fo=1, routed)           0.725     4.117    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/bits_hold[3]
+    SLICE_X27Y77         LUT6 (Prop_lut6_I4_O)        0.299     4.416 r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/left[3]_i_1/O
+                         net (fo=1, routed)           0.000     4.416    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/left[3]
+    SLICE_X27Y77         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/left_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock adc_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.570     2.749    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.083     2.832 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.691     4.524    design_1_i/FRA_Integrated_0/inst/u_acq/lopt_5
+    BUFGCTRL_X0Y1        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.091     4.615 r  design_1_i/FRA_Integrated_0/inst/u_acq/adc_mux_2/O
+                         net (fo=134, routed)         1.510     6.124    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/CLK
+    SLICE_X27Y77         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/left_reg[3]/C
+                         clock pessimism              0.115     6.239    
+    SLICE_X27Y77         FDCE (Setup_fdce_C_D)        0.031     6.270    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/left_reg[3]
+  -------------------------------------------------------------------
+                         data arrival                           4.416    
+                         clock arrival                          6.270    
+  -------------------------------------------------------------------
+                         relative delay                        -1.854    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.508     2.687    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/s_axi_aclk
+    SLICE_X28Y75         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/bits_hold_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X28Y75         FDCE (Prop_fdce_C_Q)         0.367     3.054 r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/bits_hold_reg[4]/Q
+                         net (fo=1, routed)           0.618     3.671    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/bits_hold[4]
+    SLICE_X26Y77         LUT5 (Prop_lut5_I3_O)        0.121     3.792 r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/left[4]_i_1/O
+                         net (fo=1, routed)           0.000     3.792    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/left[4]
+    SLICE_X26Y77         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/left_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock adc_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.762     3.056    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.088     3.144 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.855     4.999    design_1_i/FRA_Integrated_0/inst/u_acq/lopt_5
+    BUFGCTRL_X0Y1        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.101     5.100 r  design_1_i/FRA_Integrated_0/inst/u_acq/adc_mux_2/O
+                         net (fo=134, routed)         1.681     6.781    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/CLK
+    SLICE_X26Y77         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/left_reg[4]/C
+                         clock pessimism             -0.115     6.666    
+    SLICE_X26Y77         FDCE (Hold_fdce_C_D)         0.343     7.009    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/left_reg[4]
+  -------------------------------------------------------------------
+                         data arrival                           3.792    
+                         clock arrival                          7.009    
+  -------------------------------------------------------------------
+                         relative delay                        -3.217    
+
+
+
+Id: 9
+set_bus_skew -from [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/rx_hold_reg\[[0-9]+\]$}] -to [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/rx_reg\[[0-9]+\]$}] 10.000
+Requirement: 10.000ns
+Endpoints: 64
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+adc_clk40             clk_fpga_0            design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_reg[55]/D
+                                                                            design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_reg[28]/D
+                                                                                                            Slow         2.337      7.663
+
+
+Slack (MET) :             7.663ns  (requirement - actual skew)
+  Endpoint Source:        design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_hold_reg[55]/C
+                            (rising edge-triggered cell FDCE clocked by adc_clk40)
+  Endpoint Destination:   design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_reg[55]/D
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Reference Source:       design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_hold_reg[28]/C
+                            (rising edge-triggered cell FDCE clocked by adc_clk40)
+  Reference Destination:  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_reg[28]/D
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:    6.216ns
+  Reference Relative Delay:   3.809ns
+  Relative CRPR:              0.599ns
+  Uncertainty:                0.529ns
+  Actual Bus Skew:            2.337ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR + Uncertainty)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock adc_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.762     3.056    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.088     3.144 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.855     4.999    design_1_i/FRA_Integrated_0/inst/u_acq/lopt_5
+    BUFGCTRL_X0Y1        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.101     5.100 r  design_1_i/FRA_Integrated_0/inst/u_acq/adc_mux_2/O
+                         net (fo=134, routed)         1.684     6.784    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/CLK
+    SLICE_X29Y76         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_hold_reg[55]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X29Y76         FDCE (Prop_fdce_C_Q)         0.419     7.203 r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_hold_reg[55]/Q
+                         net (fo=2, routed)           1.537     8.740    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_hold_reg_n_0_[55]
+    SLICE_X28Y77         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_reg[55]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.511     2.690    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/s_axi_aclk
+    SLICE_X28Y77         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_reg[55]/C
+                         clock pessimism              0.115     2.805    
+    SLICE_X28Y77         FDCE (Setup_fdce_C_D)       -0.281     2.524    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_reg[55]
+  -------------------------------------------------------------------
+                         data arrival                           8.740    
+                         clock arrival                          2.524    
+  -------------------------------------------------------------------
+                         relative delay                         6.216    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock adc_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.570     2.749    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.083     2.832 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.691     4.524    design_1_i/FRA_Integrated_0/inst/u_acq/lopt_5
+    BUFGCTRL_X0Y1        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.091     4.615 r  design_1_i/FRA_Integrated_0/inst/u_acq/adc_mux_2/O
+                         net (fo=134, routed)         1.472     6.086    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/CLK
+    SLICE_X33Y68         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_hold_reg[28]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X33Y68         FDCE (Prop_fdce_C_Q)         0.367     6.453 r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_hold_reg[28]/Q
+                         net (fo=2, routed)           0.408     6.862    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_hold_reg_n_0_[28]
+    SLICE_X34Y68         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_reg[28]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.641     2.935    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/s_axi_aclk
+    SLICE_X34Y68         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_reg[28]/C
+                         clock pessimism             -0.115     2.820    
+    SLICE_X34Y68         FDCE (Hold_fdce_C_D)         0.232     3.052    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/rx_reg[28]
+  -------------------------------------------------------------------
+                         data arrival                           6.862    
+                         clock arrival                          3.052    
+  -------------------------------------------------------------------
+                         relative delay                         3.809    
+
+
+
+Id: 10
+set_bus_skew -from [get_cells -quiet -hier -regexp {.*u_freq_config/active_freq_sel_reg\[[0-9]+\]$}] -to [get_cells -quiet -hier -regexp {.*u_dac/freq_sel_sync1_reg\[[0-9]+\]$}] 10.000
+Requirement: 10.000ns
+Endpoints: 3
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_fpga_0            dac_clk40             design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/freq_sel_sync1_reg[1]/D
+                                                                            design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/freq_sel_sync1_reg[2]/D
+                                                                                                            Slow         1.317      8.683
+
+
+Slack (MET) :             8.683ns  (requirement - actual skew)
+  Endpoint Source:        design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_freq_config/active_freq_sel_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Endpoint Destination:   design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/freq_sel_sync1_reg[1]/D
+                            (rising edge-triggered cell FDCE clocked by dac_clk40)
+  Reference Source:       design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_freq_config/active_freq_sel_reg[2]/C
+                            (rising edge-triggered cell FDCE clocked by clk_fpga_0)
+  Reference Destination:  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/freq_sel_sync1_reg[2]/D
+                            (rising edge-triggered cell FDCE clocked by dac_clk40)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:   -2.072ns
+  Reference Relative Delay:  -3.419ns
+  Relative CRPR:              0.560ns
+  Uncertainty:                0.529ns
+  Actual Bus Skew:            1.317ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR + Uncertainty)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.712     3.006    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_freq_config/s_axi_aclk
+    SLICE_X57Y95         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_freq_config/active_freq_sel_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X57Y95         FDCE (Prop_fdce_C_Q)         0.456     3.462 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_freq_config/active_freq_sel_reg[1]/Q
+                         net (fo=8, routed)           0.646     4.108    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/freq_sel_sync1_reg[2]_0[1]
+    SLICE_X61Y96         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/freq_sel_sync1_reg[1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.570     2.749    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.083     2.832 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.691     4.524    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.091     4.615 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.543     6.157    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/spi_mosi_reg
+    SLICE_X61Y96         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/freq_sel_sync1_reg[1]/C
+                         clock pessimism              0.115     6.272    
+    SLICE_X61Y96         FDCE (Setup_fdce_C_D)       -0.093     6.179    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/freq_sel_sync1_reg[1]
+  -------------------------------------------------------------------
+                         data arrival                           4.108    
+                         clock arrival                          6.179    
+  -------------------------------------------------------------------
+                         relative delay                        -2.072    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.537     2.716    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_freq_config/s_axi_aclk
+    SLICE_X57Y95         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_freq_config/active_freq_sel_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X57Y95         FDCE (Prop_fdce_C_Q)         0.367     3.083 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_freq_config/active_freq_sel_reg[2]/Q
+                         net (fo=8, routed)           0.562     3.645    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/freq_sel_sync1_reg[2]_0[2]
+    SLICE_X61Y100        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/freq_sel_sync1_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.762     3.056    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.088     3.144 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.855     4.999    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.101     5.100 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.910     7.010    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/spi_mosi_reg
+    SLICE_X61Y100        FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/freq_sel_sync1_reg[2]/C
+                         clock pessimism             -0.115     6.895    
+    SLICE_X61Y100        FDCE (Hold_fdce_C_D)         0.169     7.064    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/freq_sel_sync1_reg[2]
+  -------------------------------------------------------------------
+                         data arrival                           3.645    
+                         clock arrival                          7.064    
+  -------------------------------------------------------------------
+                         relative delay                        -3.419    
+
+
+
+Id: 11
+set_bus_skew -from [get_cells -quiet -hier -regexp {.*u_acq/adc_spi_sel_reg\[[0-9]+\]$}] -to [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/sel1_reg\[[0-9]+\]$}] 10.000
+Requirement: 10.000ns
+Endpoints: 2
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_fpga_0            adc_clk40             design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sel1_reg[1]/D
+                                                                            design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sel1_reg[2]/D
+                                                                                                            Slow         1.033      8.967
+
+
+Slack (MET) :             8.967ns  (requirement - actual skew)
+  Endpoint Source:        design_1_i/FRA_Integrated_0/inst/u_acq/adc_spi_sel_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0)
+  Endpoint Destination:   design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sel1_reg[1]/D
+                            (rising edge-triggered cell FDCE clocked by adc_clk40)
+  Reference Source:       design_1_i/FRA_Integrated_0/inst/u_acq/adc_spi_sel_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0)
+  Reference Destination:  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sel1_reg[2]/D
+                            (rising edge-triggered cell FDCE clocked by adc_clk40)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:   -1.709ns
+  Reference Relative Delay:  -2.930ns
+  Relative CRPR:              0.717ns
+  Uncertainty:                0.529ns
+  Actual Bus Skew:            1.033ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR + Uncertainty)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.650     2.944    design_1_i/FRA_Integrated_0/inst/u_acq/s_axi_aclk
+    SLICE_X36Y59         FDRE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/adc_spi_sel_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X36Y59         FDRE (Prop_fdre_C_Q)         0.518     3.462 r  design_1_i/FRA_Integrated_0/inst/u_acq/adc_spi_sel_reg[1]/Q
+                         net (fo=6, routed)           0.940     4.402    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/shared_spi_sel[1]
+    SLICE_X33Y64         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sel1_reg[1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock adc_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.570     2.749    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.083     2.832 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.691     4.524    design_1_i/FRA_Integrated_0/inst/u_acq/lopt_5
+    BUFGCTRL_X0Y1        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.091     4.615 r  design_1_i/FRA_Integrated_0/inst/u_acq/adc_mux_2/O
+                         net (fo=134, routed)         1.477     6.091    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/CLK
+    SLICE_X33Y64         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sel1_reg[1]/C
+                         clock pessimism              0.115     6.206    
+    SLICE_X33Y64         FDCE (Setup_fdce_C_D)       -0.095     6.111    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sel1_reg[1]
+  -------------------------------------------------------------------
+                         data arrival                           4.402    
+                         clock arrival                          6.111    
+  -------------------------------------------------------------------
+                         relative delay                        -1.709    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.477     2.656    design_1_i/FRA_Integrated_0/inst/u_acq/s_axi_aclk
+    SLICE_X36Y59         FDRE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/adc_spi_sel_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X36Y59         FDRE (Prop_fdre_C_Q)         0.418     3.074 r  design_1_i/FRA_Integrated_0/inst/u_acq/adc_spi_sel_reg[2]/Q
+                         net (fo=6, routed)           0.802     3.876    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/shared_spi_sel[2]
+    SLICE_X33Y64         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sel1_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock adc_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.762     3.056    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.088     3.144 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.855     4.999    design_1_i/FRA_Integrated_0/inst/u_acq/lopt_5
+    BUFGCTRL_X0Y1        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.101     5.100 r  design_1_i/FRA_Integrated_0/inst/u_acq/adc_mux_2/O
+                         net (fo=134, routed)         1.650     6.750    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/CLK
+    SLICE_X33Y64         FDCE                                         r  design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sel1_reg[2]/C
+                         clock pessimism             -0.115     6.635    
+    SLICE_X33Y64         FDCE (Hold_fdce_C_D)         0.170     6.805    design_1_i/FRA_Integrated_0/inst/u_acq/core/adc/spi/sel1_reg[2]
+  -------------------------------------------------------------------
+                         data arrival                           3.876    
+                         clock arrival                          6.805    
+  -------------------------------------------------------------------
+                         relative delay                        -2.930    
+
+
+
+Id: 12
+set_bus_skew -from [get_cells [list {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[0]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[1]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[2]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[3]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[4]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[5]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[6]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[7]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[8]}]] -to [get_cells [list {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][0]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][1]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][2]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][3]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][4]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][5]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][6]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][7]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][8]}]] 10.000
+Requirement: 10.000ns
+Endpoints: 9
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+dac_clk40             clk_fpga_0            design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][3]/D
+                                                                            design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][8]/D
+                                                                                                            Slow         1.359      8.641
+
+
+Slack (MET) :             8.641ns  (requirement - actual skew)
+  Endpoint Source:        design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by dac_clk40)
+  Endpoint Destination:   design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][3]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0)
+  Reference Source:       design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[8]/C
+                            (rising edge-triggered cell FDRE clocked by dac_clk40)
+  Reference Destination:  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][8]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:    5.328ns
+  Reference Relative Delay:   3.828ns
+  Relative CRPR:              0.671ns
+  Uncertainty:                0.529ns
+  Actual Bus Skew:            1.359ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR + Uncertainty)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.762     3.056    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.088     3.144 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.855     4.999    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.101     5.100 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.725     6.825    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_clk
+    SLICE_X84Y98         FDRE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X84Y98         FDRE (Prop_fdre_C_Q)         0.419     7.244 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[3]/Q
+                         net (fo=1, routed)           0.657     7.901    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/async_path[3]
+    SLICE_X84Y94         FDRE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.546     2.725    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_clk
+    SLICE_X84Y94         FDRE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][3]/C
+                         clock pessimism              0.115     2.840    
+    SLICE_X84Y94         FDRE (Setup_fdre_C_D)       -0.267     2.573    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][3]
+  -------------------------------------------------------------------
+                         data arrival                           7.901    
+                         clock arrival                          2.573    
+  -------------------------------------------------------------------
+                         relative delay                         5.328    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.570     2.749    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.083     2.832 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.691     4.524    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.091     4.615 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.548     6.162    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_clk
+    SLICE_X83Y92         FDRE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[8]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X83Y92         FDRE (Prop_fdre_C_Q)         0.367     6.529 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/src_gray_ff_reg[8]/Q
+                         net (fo=1, routed)           0.366     6.896    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/async_path[8]
+    SLICE_X84Y92         FDRE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][8]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.720     3.014    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_clk
+    SLICE_X84Y92         FDRE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][8]/C
+                         clock pessimism             -0.115     2.899    
+    SLICE_X84Y92         FDRE (Hold_fdre_C_D)         0.169     3.068    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.rd_pntr_cdc_inst/dest_graysync_ff_reg[0][8]
+  -------------------------------------------------------------------
+                         data arrival                           6.896    
+                         clock arrival                          3.068    
+  -------------------------------------------------------------------
+                         relative delay                         3.828    
+
+
+
+Id: 13
+set_bus_skew -from [get_cells [list {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[0]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[1]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[2]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[3]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[4]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[5]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[6]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[7]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[8]}]] -to [get_cells [list {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][0]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][1]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][3]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][4]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][5]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][6]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][7]} {design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][8]}]] 10.000
+Requirement: 10.000ns
+Endpoints: 9
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_fpga_0            dac_clk40             design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][3]/D
+                                                                            design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]/D
+                                                                                                            Slow         1.495      8.505
+
+
+Slack (MET) :             8.505ns  (requirement - actual skew)
+  Endpoint Source:        design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0)
+  Endpoint Destination:   design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][3]/D
+                            (rising edge-triggered cell FDRE clocked by dac_clk40)
+  Reference Source:       design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0)
+  Reference Destination:  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]/D
+                            (rising edge-triggered cell FDRE clocked by dac_clk40)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            10.000ns
+  Endpoint Relative Delay:   -1.983ns
+  Reference Relative Delay:  -3.509ns
+  Relative CRPR:              0.560ns
+  Uncertainty:                0.529ns
+  Actual Bus Skew:            1.495ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR + Uncertainty)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.722     3.016    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_clk
+    SLICE_X83Y99         FDRE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X83Y99         FDRE (Prop_fdre_C_Q)         0.419     3.435 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[3]/Q
+                         net (fo=1, routed)           0.594     4.029    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/async_path[3]
+    SLICE_X83Y98         FDRE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.570     2.749    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.083     2.832 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.691     4.524    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.091     4.615 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.550     6.164    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_clk
+    SLICE_X83Y98         FDRE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][3]/C
+                         clock pessimism              0.115     6.279    
+    SLICE_X83Y98         FDRE (Setup_fdre_C_D)       -0.267     6.012    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][3]
+  -------------------------------------------------------------------
+                         data arrival                           4.029    
+                         clock arrival                          6.012    
+  -------------------------------------------------------------------
+                         relative delay                        -1.983    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088     1.088    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.091     1.179 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.547     2.726    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_clk
+    SLICE_X83Y99         FDRE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X83Y99         FDRE (Prop_fdre_C_Q)         0.367     3.093 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/src_gray_ff_reg[2]/Q
+                         net (fo=1, routed)           0.471     3.564    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/async_path[2]
+    SLICE_X83Y100        FDRE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock dac_clk40 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  design_1_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y31       BUFG (Prop_bufg_I_O)         0.101     1.294 r  design_1_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=22297, routed)       1.762     3.056    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/clk_in1
+    MMCME2_ADV_X0Y0      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT2)
+                                                      0.088     3.144 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_wiz/inst/mmcm_adv_inst/CLKOUT2
+                         net (fo=2, routed)           1.855     4.999    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/lopt_6
+    BUFGCTRL_X0Y3        BUFGCTRL (Prop_bufgctrl_I1_O)
+                                                      0.101     5.100 r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_clock_reset/u_clk_mux_2/O
+                         net (fo=371, routed)         1.917     7.017    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_clk
+    SLICE_X83Y100        FDRE                                         r  design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]/C
+                         clock pessimism             -0.115     6.902    
+    SLICE_X83Y100        FDRE (Hold_fdre_C_D)         0.170     7.072    design_1_i/FRA_Integrated_0/inst/u_gen/u_core/u_dac/u_fifo/fifo_inst/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_cdc_pntr.wr_pntr_cdc_inst/dest_graysync_ff_reg[0][2]
+  -------------------------------------------------------------------
+                         data arrival                           3.564    
+                         clock arrival                          7.072    
+  -------------------------------------------------------------------
+                         relative delay                        -3.509    
+
+
+

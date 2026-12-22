@@ -1,0 +1,55 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date         : Tue Dec 22 10:35:40 2026
+| Host         : DESKTOP-I6IMDGD running 64-bit major release  (build 9200)
+| Command      : report_clock_interaction -file C:/GITHUB_LINKEDLN/reports/V2_4_Clock_Interaction.rpt
+| Design       : design_1_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.11 2014-09-11
+------------------------------------------------------------------------------------------------------
+
+Clock Interaction Report
+
+Clock Interaction Table
+-----------------------
+
+                                        WNS                            TNS Failing  TNS Total    WNS Path         Clock-Pair           Inter-Clock              
+From Clock          To Clock            Clock Edges  WNS(ns)  TNS(ns)    Endpoints    Endpoints  Requirement(ns)  Classification       Constraints              
+------------------  ------------------  -----------  -------  -------  -----------  -----------  ---------------  -------------------  -----------------------  
+adc_clk40           adc_clk40           rise - rise    18.47     0.00            0          376            25.00  Clean                Timed                    
+adc_clk40           adc_clk48                                                    0          376                   Ignored              Exclusive Groups         
+adc_clk40           adc_clk64                                                    0          376                   Ignored              Exclusive Groups         
+adc_clk40           clk_fpga_0          rise - rise     7.76     0.00            0           65            10.00  Ignored              Max Delay Datapath Only  
+adc_clk48           adc_clk40                                                    0          376                   Ignored              Exclusive Groups         
+adc_clk48           adc_clk48           rise - rise    14.32     0.00            0          376            20.83  Clean                Timed                    
+adc_clk48           adc_clk64                                                    0          376                   Ignored              Exclusive Groups         
+adc_clk48           clk_fpga_0          rise - rise     7.76     0.00            0           65            10.00  Ignored              Max Delay Datapath Only  
+adc_clk64           adc_clk40                                                    0          376                   Ignored              Exclusive Groups         
+adc_clk64           adc_clk48                                                    0          376                   Ignored              Exclusive Groups         
+adc_clk64           adc_clk64           rise - rise     9.11     0.00            0          376            15.62  Clean                Timed                    
+adc_clk64           clk_fpga_0          rise - rise     7.76     0.00            0           65            10.00  Ignored              Max Delay Datapath Only  
+clk_fpga_0          adc_clk40           rise - rise     8.11     0.00            0           48            10.00  Ignored              Max Delay Datapath Only  
+clk_fpga_0          adc_clk48           rise - rise     8.11     0.00            0           48            10.00  Ignored              Max Delay Datapath Only  
+clk_fpga_0          adc_clk64           rise - rise     8.11     0.00            0           48            10.00  Ignored              Max Delay Datapath Only  
+clk_fpga_0          clk_40mhz                                                    0            2                   Ignored              False Path               
+clk_fpga_0          clk_48mhz                                                    0            4                   Ignored              False Path               
+clk_fpga_0          clk_64mhz                                                    0            4                   Ignored              False Path               
+clk_fpga_0          clk_fpga_0          rise - rise     0.27     0.00            0        60520            10.00  Clean                Partial False Path       
+clk_fpga_0          dac_clk40           rise - rise     8.52     0.00            0           58            10.00  Ignored              Max Delay Datapath Only  
+clk_fpga_0          dac_clk48           rise - rise     8.52     0.00            0           58            10.00  Ignored              Max Delay Datapath Only  
+clk_fpga_0          dac_clk64           rise - rise     8.52     0.00            0           58            10.00  Ignored              Max Delay Datapath Only  
+dac_clk40           clk_fpga_0          rise - rise     8.27     0.00            0           43            10.00  Ignored              Max Delay Datapath Only  
+dac_clk40           dac_clk40           rise - rise    16.45     0.00            0          909            25.00  Clean                Timed                    
+dac_clk40           dac_clk48                                                    0          909                   Ignored              Exclusive Groups         
+dac_clk40           dac_clk64                                                    0          909                   Ignored              Exclusive Groups         
+dac_clk48           clk_fpga_0          rise - rise     8.27     0.00            0           43            10.00  Ignored              Max Delay Datapath Only  
+dac_clk48           dac_clk40                                                    0          909                   Ignored              Exclusive Groups         
+dac_clk48           dac_clk48           rise - rise    12.29     0.00            0          909            20.83  Clean                Timed                    
+dac_clk48           dac_clk64                                                    0          909                   Ignored              Exclusive Groups         
+dac_clk64           clk_fpga_0          rise - rise     8.27     0.00            0           43            10.00  Ignored              Max Delay Datapath Only  
+dac_clk64           dac_clk40                                                    0          909                   Ignored              Exclusive Groups         
+dac_clk64           dac_clk48                                                    0          909                   Ignored              Exclusive Groups         
+dac_clk64           dac_clk64           rise - rise     7.08     0.00            0          909            15.62  Clean                Timed                    
+
+

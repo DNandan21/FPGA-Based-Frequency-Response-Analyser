@@ -1,0 +1,68 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date         : Tue Dec 22 10:48:58 2026
+| Host         : DESKTOP-I6IMDGD running 64-bit major release  (build 9200)
+| Command      : report_exceptions -file C:/GITHUB_LINKEDLN/reports/V2_4_Timing_Exceptions.rpt
+| Design       : design_1_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.11 2014-09-11
+-----------------------------------------------------------------------------------------------
+
+Exceptions Report
+
+Position  From                                                                              Through         To                                                                                Setup           Hold            Status           
+--------  --------------------------------------------------------------------------------  --------------  --------------------------------------------------------------------------------  --------------  --------------  -----------------
+3         *                                                                                 *               [get_pins -hier *cdc_to*/D]                                                       false           false           Invalid endpoint 
+12        [get_cells -quiet -hier -regexp {.*u_dac/u_read_cdc/req_toggle_reg$}]             *               [get_cells -quiet -hier -regexp {.*u_dac/u_read_cdc/req_sync_reg\[0\]$}]          max_dpo=10      -               
+13        [get_cells -quiet -hier -regexp {.*u_dac/u_read_cdc/ack_toggle_reg$}]             *               [get_cells -quiet -hier -regexp {.*u_dac/u_read_cdc/ack_sync_reg\[0\]$}]          max_dpo=10      -               
+14        [get_cells -quiet -hier -regexp {.*u_dac/u_manual_cdc/req_toggle_reg$}]           *               [get_cells -quiet -hier -regexp {.*u_dac/u_manual_cdc/req_sync_reg\[0\]$}]        max_dpo=10      -               
+15        [get_cells -quiet -hier -regexp {.*u_dac/u_manual_cdc/ack_toggle_reg$}]           *               [get_cells -quiet -hier -regexp {.*u_dac/u_manual_cdc/ack_sync_reg\[0\]$}]        max_dpo=10      -               
+16        [get_cells -quiet -hier -regexp {.*u_dac/u_config_cdc/req_toggle_reg$}]           *               [get_cells -quiet -hier -regexp {.*u_dac/u_config_cdc/req_sync_reg\[0\]$}]        max_dpo=10      -               
+17        [get_cells -quiet -hier -regexp {.*u_dac/u_config_cdc/ack_toggle_reg$}]           *               [get_cells -quiet -hier -regexp {.*u_dac/u_config_cdc/ack_sync_reg\[0\]$}]        max_dpo=10      -               
+18        [get_cells -quiet -hier -regexp {.*u_read_cdc/cmd_hold_reg\[[0-9]+\]$}]           *               [get_cells -quiet -hier -regexp {.*u_read_cdc/spi_read_cmd_reg\[[0-9]+\]$}]       max_dpo=10      -               
+20        [get_cells -quiet -hier -regexp {.*u_read_cdc/data_hold_reg\[[0-9]+\]$}]          *               [get_cells -quiet -hier -regexp {.*u_read_cdc/gen_read_data_reg\[[0-9]+\]$}]      max_dpo=10      -               
+22        [get_cells -quiet -hier -regexp {.*u_read_cdc/error_hold_reg$}]                   *               [get_cells -quiet -hier -regexp {.*u_read_cdc/gen_read_error_reg$}]               max_dpo=10      -               
+23        [get_cells -quiet -hier -regexp {.*u_manual_cdc/addr_hold_reg\[[0-9]+\]$}]        *               [get_cells -quiet -hier -regexp {.*u_manual_cdc/spi_write_addr_reg\[[0-9]+\]$}]   max_dpo=10      -               
+25        [get_cells -quiet -hier -regexp {.*u_manual_cdc/data_hold_reg\[[0-9]+\]$}]        *               [get_cells -quiet -hier -regexp {.*u_manual_cdc/spi_write_data_reg\[[0-9]+\]$}]   max_dpo=10      -               
+27        [get_cells -quiet -hier -regexp {.*u_manual_cdc/error_hold_reg$}]                 *               [get_cells -quiet -hier -regexp {.*u_manual_cdc/gen_write_error_reg$}]            max_dpo=10      -               
+28        [get_cells -quiet -hier -regexp {.*u_config_cdc/range_hold_reg\[[0-9]+\]$}]       *               [get_cells -quiet -hier -regexp {.*u_config_cdc/spi_range_sel_reg\[[0-9]+\]$}]    max_dpo=10      -               
+30        [get_cells -quiet -hier -regexp {.*u_config_cdc/active_range_hold_reg\[[0-9]+\]$  *               [get_cells -quiet -hier -regexp {.*u_config_cdc/gen_active_range_reg\[[0-9]+\]$}  max_dpo=10      -               
+          }]                                                                                                ]                                                                                                                 
+32        [get_cells -quiet -hier -regexp {.*u_config_cdc/error_hold_reg$}]                 *               [get_cells -quiet -hier -regexp {.*u_config_cdc/gen_config_error_reg$}]           max_dpo=10      -               
+33        [get_cells -quiet -hier -regexp {.*u_config_cdc/error_hold_reg$}]                 *               [get_cells -quiet -hier -regexp {.*u_config_cdc/gen_active_range_reg\[[0-9]+\]$}  max_dpo=10      -               
+                                                                                                            ]                                                                                                                 
+34        [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/req_reg$}]                  *               [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/req1_reg$}]                 max_dpo=10      -               
+35        [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/ack_reg$}]                  *               [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/ack1_reg$}]                 max_dpo=10      -               
+36        [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/tx_hold_reg\[[0-9]+\]$}]    *               [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/sh_reg\[[0-9]+\]$}]         max_dpo=10      -               
+38        [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/bits_hold_reg\[[0-9]+\]$}]  *               [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/left_reg\[[0-9]+\]$}]       max_dpo=10      -               
+40        [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/rx_hold_reg\[[0-9]+\]$}]    *               [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/rx_reg\[[0-9]+\]$}]         max_dpo=10      -               
+42        [get_cells -quiet -hier -regexp {.*u_gen/u_core/ldac_toggle_reg$}]                *               [get_cells -quiet -hier -regexp {.*u_gen/u_core/ldac_sync_reg\[0\]$}]             max_dpo=10      -               
+43        [get_cells -quiet -hier -regexp {.*u_dac/init_done_src_reg$}]                     *               [get_cells -quiet -hier -regexp {.*u_dac/init_done_sync_reg\[0\]$}]               max_dpo=10      -               
+44        [get_cells -quiet -hier -regexp {.*u_dac/spi_idle_src_reg$}]                      *               [get_cells -quiet -hier -regexp {.*u_dac/idle_sync_reg\[0\]$}]                    max_dpo=10      -               
+45        [get_cells -quiet -hier -regexp {.*u_freq_config/active_freq_sel_reg\[[0-9]+\]$}  *               [get_cells -quiet -hier -regexp {.*u_dac/freq_sel_sync1_reg\[[0-9]+\]$}]          max_dpo=10      -               
+          ]                                                                                                                                                                                                                   
+47        [get_cells -quiet -hier -regexp {.*u_acq/adc_spi_sel_reg\[[0-9]+\]$}]             *               [get_cells -quiet -hier -regexp {.*u_acq/core/adc/spi/sel1_reg\[[0-9]+\]$}]       max_dpo=10      -               
+49        [get_cells -hier -regexp {.*u_clock_reset/subsystem_rst_n_reg$}]                  *               [get_pins -hier -regexp {.*u_gen/u_core/(ldac_spi_reset_reg|u_dac/spi_reset_sync  false           false           
+                                                                                                            _reg)\[[0-2]\]/CLR$}]                                                                                             
+50        [get_clocks clk_fpga_0]                                                           *               [get_pins -hier -regexp {.*u_acq/core/adc/spi/spi_reset_sync_reg\[[0-2]\]/CLR$}]  false           false           
+51        [get_cells -hier -regexp {.*u_freq_config/active_freq_sel_reg\[[0-9]+\]$}]        *               [get_pins -hier -regexp {.*u_clock_reset/u_clk_mux_[12]/S[01]$}]                  false           false           
+52        [get_cells -hier -regexp {.*u_acq/adc_spi_sel_reg\[[0-9]+\]$}]                    *               [get_pins -hier -regexp {.*u_acq/adc_mux_[12]/S[01]$}]                            false           false           
+53        [get_cells src_gray_ff_reg*]                                                      *               [get_cells {dest_graysync_ff_reg[0]*}]                                            max_dpo=15.625  -               
+55        [get_cells src_gray_ff_reg*]                                                      *               [get_cells {dest_graysync_ff_reg[0]*}]                                            max_dpo=10      -               
+61        *                                                                                 *               [get_cells {syncstages_ff_reg[0]}]                                                false           false           
+62        *                                                                                 *               [get_cells {syncstages_ff_reg[0]}]                                                false           false           
+63        *                                                                                 *               [get_cells {syncstages_ff_reg[0]}]                                                false           false           
+10        [get_clocks { dac_clk64 }]                                                                        [get_clocks { dac_clk40 }]                                                        clock_group     clock_group     
+10        [get_clocks { dac_clk48 }]                                                                        [get_clocks { dac_clk40 }]                                                        clock_group     clock_group     
+10        [get_clocks { dac_clk64 }]                                                                        [get_clocks { dac_clk48 }]                                                        clock_group     clock_group     
+10        [get_clocks { dac_clk40 }]                                                                        [get_clocks { dac_clk48 }]                                                        clock_group     clock_group     
+10        [get_clocks { dac_clk40 }]                                                                        [get_clocks { dac_clk64 }]                                                        clock_group     clock_group     
+10        [get_clocks { dac_clk48 }]                                                                        [get_clocks { dac_clk64 }]                                                        clock_group     clock_group     
+11        [get_clocks { adc_clk64 }]                                                                        [get_clocks { adc_clk40 }]                                                        clock_group     clock_group     
+11        [get_clocks { adc_clk48 }]                                                                        [get_clocks { adc_clk40 }]                                                        clock_group     clock_group     
+11        [get_clocks { adc_clk64 }]                                                                        [get_clocks { adc_clk48 }]                                                        clock_group     clock_group     
+11        [get_clocks { adc_clk40 }]                                                                        [get_clocks { adc_clk48 }]                                                        clock_group     clock_group     
+11        [get_clocks { adc_clk40 }]                                                                        [get_clocks { adc_clk64 }]                                                        clock_group     clock_group     
+11        [get_clocks { adc_clk48 }]                                                                        [get_clocks { adc_clk64 }]                                                        clock_group     clock_group     
+
